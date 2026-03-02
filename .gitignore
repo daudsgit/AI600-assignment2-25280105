@@ -1,0 +1,8 @@
+venv/
+processed_data/
+__pycache__/
+.ipynb_checkpoints/
+*.npz
+.DS_Store
+leaderboard_submission*
+best_*.pth
